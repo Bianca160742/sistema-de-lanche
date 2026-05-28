@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lanchonete JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🍔Lanchonete🍔</h1>
+
+    <h2>Cardápio</h2>
+
+    <div class="menu">
+      <div class="item">1 - Hambúrguer - R$10</div>
+      <div class="item">2 - Cheeseburger - R$12</div>
+      <div class="item">3 - Refrigerante - R$6</div>
+      <div class="item">4 - Batata Frita - R$8</div>
+      <div class="item">5 - Milkshake - R$15</div>
+    </div>
+
+    <div class="formulario">
+      <input type="number" id="codigo" placeholder="Código do produto">
+      <input type="number" id="quantidade" placeholder="Quantidade">
+
+      <button onclick="adicionarPedido()">
+        Adicionar Pedido
+      </button>
+
+      <button onclick="removerUltimo()">
+        Remover Último 🗑️
+      </button>
+    </div>
+
+    <h2>Pedidos</h2>
+
+    <ul id="listaPedidos"></ul>
+
+    <div class="resultado">
+      <p>Total Bruto: R$ <span id="totalBruto">0</span></p>
+      <p>Desconto: R$ <span id="desconto">0</span></p>
+      <p>Taxa Serviço: R$ <span id="taxa">0</span></p>
+      <p>Média por Item: R$ <span id="media">0</span></p>
+      <p>Item Mais Caro: <span id="maisCaro">Nenhum</span></p>
+
+      <h3>Total Final: R$ <span id="totalFinal">0</span></h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

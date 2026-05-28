@@ -1,0 +1,70 @@
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-image: linear-gradient(#777,#2c2c3a);
+  padding: 20px;
+}
+
+.container {
+  background: none;
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  border-color: #eee;
+  border-width: 2px;
+  border-style: solid;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.menu {
+  margin-bottom: 20px;
+}
+
+.item {
+  background: none;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border-style: solid;
+  border-color: #eee;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.resultado {
+  margin-top: 20px;
+  background: none;
+  padding: 15px;
+  border-radius: 10px;
+   border-style: solid;
+  border-color: #ede6e6;
+  text-decoration-color: #ddd;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #ddd;
+  margin: 5px 0;
+  padding: 10px;
+}
